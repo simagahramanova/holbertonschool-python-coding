@@ -10,5 +10,4 @@ if number >= 0:
     elif number % 10 <5:
         print("Last digit of", number, "is", last_digit, "and is less than 6 and not 0")
 else:
-     print("Last digit of", number, "is", -(abs(number) % 10), "and is less than 6 and not 0")
-    
+    print("Last digit of", number, "is", - (abs(number) % 10), "and is less than 6 and not 0")
