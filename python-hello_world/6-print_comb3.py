@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 for num in range (0,10):
     for num1 in range(i+1,10):
-        print("{:02d}".format(i*10+j), ends=", " if i < 8 or j < 9 else "\n")
+        print("{:02d}".format(num*10+num1), ends=", " if num < 8 or num1 < 9 else "\n")
         
 
 
